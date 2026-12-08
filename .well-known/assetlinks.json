@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.msallam.elixirlab",
+      "sha256_cert_fingerprints": [
+        "FF:EB:4F:B6:5A:99:09:44:CE:9B:6C:19:A3:B8:0C:06:92:4B:C8:54:64:D3:B6:DC:8E:D7:DD:B1:58:8A:96:98"
+      ]
+    }
+  }
+]
