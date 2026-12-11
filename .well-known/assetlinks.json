@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "com.msallam.elixirlab",
       "sha256_cert_fingerprints": [
-        "FF:EB:4F:B6:5A:99:09:44:CE:9B:6C:19:A3:B8:0C:06:92:4B:C8:54:64:D3:B6:DC:8E:D7:DD:B1:58:8A:96:98"
+        "FF:EB:4F:B6:5A:99:09:44:CE:9B:6C:19:A3:B8:0C:06:92:4B:C8:54:64:D3:B6:DC:8E:D7:DD:B1:58:8A:96:98",
+        "11:A7:EE:0F:D0:A8:8D:0E:18:A8:B4:A8:3B:41:05:07:5F:4C:2E:E8:01:6C:75:18:FF:9E:A2:72:C1:D3:35:72",
+        "4F:E9:05:14:74:09:AB:47:C1:23:CD:DC:B1:83:86:A1:10:EB:A6:06:F5:81:A3:CB:E5:01:4E:C7:95:DC:24:CD"
       ]
     }
   }
